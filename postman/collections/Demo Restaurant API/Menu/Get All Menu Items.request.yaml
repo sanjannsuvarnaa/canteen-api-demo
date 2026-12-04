@@ -1,0 +1,5 @@
+$kind: http-request
+description: Retrieves all menu items currently stored in the in-memory collection.
+url: "{{baseUrl}}/api/menu"
+method: GET
+order: 1000

@@ -1,0 +1,5 @@
+$kind: http-request
+description: Deletes a menu item by ID. Returns 204 No Content on success, 404 if not found.
+url: "{{baseUrl}}/api/menu/{{menuItemId}}"
+method: DELETE
+order: 5000

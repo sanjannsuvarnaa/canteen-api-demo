@@ -1,0 +1,11 @@
+# Use this workspace to collaborate
+workspace:
+  id: d2bd8b42-a7c5-4b3f-8053-07ff5743d50f
+
+localResources:
+  collections:
+    - ../src/main/resources/api-collection.json
+
+cloudResources:
+  collections:
+    ../postman/collections/Demo Restaurant API: e1f8de5a-2834-457a-9a69-2c8234b0402f

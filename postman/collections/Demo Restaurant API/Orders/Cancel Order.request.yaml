@@ -1,0 +1,5 @@
+$kind: http-request
+description: Cancels an order by ID. Returns 404 if not found, 409 if the order is already delivered.
+url: "{{baseUrl}}/api/orders/{{orderId}}/cancel"
+method: PUT
+order: 5000

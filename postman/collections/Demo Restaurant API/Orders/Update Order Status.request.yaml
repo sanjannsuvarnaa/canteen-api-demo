@@ -1,0 +1,13 @@
+$kind: http-request
+description: "Updates the status of an order. Valid statuses: PENDING, PREPARING, READY, DELIVERED, CANCELLED. Returns 400 for invalid status, 404 if order not found, 409 if order is already cancelled."
+url: "{{baseUrl}}/api/orders/{{orderId}}/status"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "status": "PREPARING"
+    }
+order: 4000

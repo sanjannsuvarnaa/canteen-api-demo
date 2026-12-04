@@ -1,0 +1,22 @@
+$kind: http-request
+description: Creates a new order from a list of menu items. Each item needs menuItemId and quantity (price is ignored and recalculated from the menu). Returns 201 Created. Returns 400 if a menu item ID is invalid.
+url: "{{baseUrl}}/api/orders"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    [
+      {
+        "menuItemId": 2,
+        "quantity": 2,
+        "price": 0
+      },
+      {
+        "menuItemId": 2,
+        "quantity": 1,
+        "price": 0
+      }
+    ]
+order: 1000
