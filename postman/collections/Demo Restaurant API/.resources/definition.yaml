@@ -1,0 +1,9 @@
+$kind: collection
+description: |-
+  Postman collection for the Menu and Order management APIs.
+
+  Base URL: [http://localhost:9000](http://localhost:9000)
+variables:
+  baseUrl: http://localhost:9000
+  menuItemId: "1"
+  orderId: "1"

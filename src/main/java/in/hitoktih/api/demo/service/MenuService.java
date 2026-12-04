@@ -1,3 +1,4 @@
+// Team 01 feature simulation: prepare the starter menu for the canteen.
 package in.hitoktih.api.demo.service;
 
 import in.hitoktih.api.demo.models.MenuItem;

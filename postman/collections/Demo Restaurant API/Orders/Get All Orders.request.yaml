@@ -1,0 +1,5 @@
+$kind: http-request
+description: Retrieves all orders currently stored in the in-memory collection.
+url: "{{baseUrl}}/api/orders"
+method: GET
+order: 2000

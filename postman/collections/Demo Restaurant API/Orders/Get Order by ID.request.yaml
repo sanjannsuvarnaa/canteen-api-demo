@@ -1,0 +1,5 @@
+$kind: http-request
+description: Retrieves a single order by its ID. Returns 404 if not found.
+url: "{{baseUrl}}/api/orders/{{orderId}}"
+method: GET
+order: 3000

@@ -1,0 +1,5 @@
+$kind: http-request
+description: Checks application health. A healthy application returns 200 OK with status UP.
+url: "{{baseUrl}}/actuator/health"
+method: GET
+order: 1000

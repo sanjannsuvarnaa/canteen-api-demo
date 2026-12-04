@@ -1,0 +1,15 @@
+$kind: http-request
+description: Creates a new menu item. The ID is auto-assigned. Returns 201 Created.
+url: "{{baseUrl}}/api/menu"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Vada",
+      "description": "Crispy fried vada",
+      "price": 30
+    }
+order: 3000

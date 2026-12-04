@@ -1,0 +1,15 @@
+$kind: http-request
+description: Updates an existing menu item by ID. Returns 404 if not found.
+url: "{{baseUrl}}/api/menu/{{menuItemId}}"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Rava Idli",
+      "description": "Idli made from rava",
+      "price": 25
+    }
+order: 4000
